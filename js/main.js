@@ -1,0 +1,1 @@
+document.getElementById('year').textContent=new Date().getFullYear();document.getElementById('contactForm').addEventListener('submit',function(e){e.preventDefault();document.getElementById('formMessage').textContent='Gracias. Este formulario es una demostración y aún no envía mensajes.';this.reset();});
