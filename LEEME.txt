@@ -1,0 +1,20 @@
+S.A.R.A. Telecomunicaciones - Pagina web
+
+COMO USARLA
+1. Descomprime la carpeta.
+2. Abre index.html con doble clic (Chrome, Edge o Firefox).
+
+ESTRUCTURA
+index.html     -> contenido de la pagina
+css/styles.css -> estilos y diseno
+js/main.js     -> funciones (formulario y ano del pie)
+img/           -> logos y fotos
+
+PARA PUBLICARLA EN INTERNET
+Sube toda la carpeta a un hosting (Netlify, Vercel, GitHub Pages o el hosting de tu dominio).
+
+PENDIENTE DE COMPLETAR
+- Telefono y correo reales (barra superior y seccion Contacto)
+- Direccion real
+- Enlaces de redes sociales
+- Formulario: ahora es de demostracion, no envia mensajes
